@@ -98,7 +98,7 @@ uv run --frozen python scripts/aggregate.py
 ## 当前统计
 
 <!--STATS-->
-更新于 **2026-12-28 06:32:44 北京时间**，共 **3343** 个去重节点
+更新于 **2026-12-28 15:06:18 北京时间**，共 **3560** 个去重节点
 
 | 上游源 | 节点数 |
 |---|---|
@@ -106,15 +106,15 @@ uv run --frozen python scripts/aggregate.py
 | zueston | 777 |
 | shifeiquan | 200 |
 | snakem982 | 64 |
-| 0xRadikal | 1705 |
-| nodesradar | 319 |
-| 735754647 | 40 |
+| 0xRadikal | 1909 |
+| nodesradar | 330 |
+| 735754647 | 49 |
 | Barabama | 3 |
 | anaer | 0 |
 | MhdiTaheri | 5 |
 | free-nodes | 12 |
-| mahdibland | 9 |
-| barry-far | 209 |
+| mahdibland | 0 |
+| barry-far | 211 |
 <!--/STATS-->
 
 ## 声明
